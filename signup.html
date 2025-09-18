@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Create Account</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left side -->
+    <div class="left-side">
+      <img src="images/signup.png" alt="Mascot">
+    </div>
+
+    <!-- Right side-->
+    <div class="right-side">
+      <form class="login-form" onsubmit="return handleSignup(event)">
+        <h1>Chitti Accounts</h1>
+        <h2>Create Account</h2>
+
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Password" required />
+
+        <!-- Recaptcha -->
+        <div class="captcha-box">
+          <input type="checkbox" id="notRobot"> I'm not a robot
+        </div>
+
+        <button type="submit" class="btn-primary">Sign up</button>
+
+        <div class="divider"><span>or</span></div>
+
+        <button type="button" class="btn-google" onclick="googleSignup()">
+          <i class="fa-brands fa-google"></i> Signup with Google
+        </button>
+
+        <p class="small-text">
+          By joining you agree to our <a href="#">TERMS</a> and
+          <a href="#">Privacy Policy</a>
+        </p>
+        <p class="small-text">
+          Having account ? <a href="login.html">LOGIN</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

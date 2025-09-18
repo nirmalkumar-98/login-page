@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Two-column layout */
+.container {
+  display: flex;
+  max-width: 1000px;
+  width: 95%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Left side */
+.left-side {
+  background: #fef8ec;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+.left-side img {
+  max-width: 90%;
+  height: auto;
+}
+
+/* Right side */
+.right-side {
+  flex: 1;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 320px;
+}
+
+.login-form h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+  color: #2d2d2d;
+}
+
+.login-form h2 {
+  text-align: center;
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+/* Buttons */
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #f7a600;     
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-primary:hover {
+  background: #e89800;
+}
+
+.divider {
+  text-align: center;
+  margin: 18px 0;
+  position: relative;
+}
+.divider span {
+  background: #fff;
+  padding: 0 10px;
+  color: #777;
+}
+.divider:before, .divider:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #ccc;
+}
+.divider:before { left: 0; }
+.divider:after { right: 0; }
+
+.btn-google {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.btn-google img {
+  width: 20px;
+}
+
+.links {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+.links a {
+  color: #f7a600;
+  text-decoration: none;
+}
+.links a:hover {
+  text-decoration: underline;
+}
+
+ /* Responsive kana code */
+@media(max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .left-side {
+    order: 2;
+  }
+  .right-side {
+    order: 1;
+  }
+}
